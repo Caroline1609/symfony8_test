@@ -11,6 +11,8 @@ return [PHP_INT_MAX, new class() implements \Symfony\Component\Cache\Traits\Cach
                 [
                     'ApiPlatform\\State\\ApiResource\\Error',
                     'ApiPlatform\\Validator\\Exception\\ValidationException',
+                    'App\\Entity\\City',
+                    'App\\Entity\\Country',
                 ],
             ],
         ],

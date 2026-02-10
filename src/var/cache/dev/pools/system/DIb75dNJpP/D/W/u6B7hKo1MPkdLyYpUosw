@@ -679,28 +679,28 @@ return [PHP_INT_MAX, new class() implements \Symfony\Component\Cache\Traits\Cach
             ],
             'inputFormats' => [
                 2 => [
-                    'jsonld' => [
-                        'application/ld+json',
+                    'json' => [
+                        'application/json',
                     ],
                 ],
                 4 => [
-                    'jsonld' => [
-                        'application/ld+json',
+                    'json' => [
+                        'application/json',
                     ],
                 ],
                 7 => [
-                    'jsonld' => [
-                        'application/ld+json',
+                    'json' => [
+                        'application/json',
                     ],
                 ],
                 9 => [
-                    'jsonld' => [
-                        'application/ld+json',
+                    'json' => [
+                        'application/json',
                     ],
                 ],
                 11 => [
-                    'jsonld' => [
-                        'application/ld+json',
+                    'json' => [
+                        'application/json',
                     ],
                 ],
             ],
