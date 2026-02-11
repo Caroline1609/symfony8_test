@@ -29,17 +29,28 @@ return [
                             .'|(*:314)'
                         .')'
                     .')'
-                    .'|ountries(?'
-                        .'|/([^/\\.]++)(?:\\.([^/]++))?(*:361)'
-                        .'|(?:\\.([^/]++))?(?'
-                            .'|(*:387)'
+                    .'|o(?'
+                        .'|ntinents(?'
+                            .'|/([^/\\.]++)(?:\\.([^/]++))?(*:365)'
+                            .'|(?:\\.([^/]++))?(?'
+                                .'|(*:391)'
+                            .')'
+                            .'|/([^/\\.]++)(?:\\.([^/]++))?(?'
+                                .'|(*:429)'
+                            .')'
                         .')'
-                        .'|/([^/\\.]++)(?:\\.([^/]++))?(?'
-                            .'|(*:425)'
+                        .'|untries(?'
+                            .'|/([^/\\.]++)(?:\\.([^/]++))?(*:475)'
+                            .'|(?:\\.([^/]++))?(?'
+                                .'|(*:501)'
+                            .')'
+                            .'|/([^/\\.]++)(?:\\.([^/]++))?(?'
+                                .'|(*:539)'
+                            .')'
                         .')'
                     .')'
                 .')'
-                .'|/_error/(\\d+)(?:\\.([^/]++))?(*:464)'
+                .'|/_error/(\\d+)(?:\\.([^/]++))?(*:579)'
             .')/?$}sDu',
     ],
     [ // $dynamicRoutes
@@ -63,16 +74,25 @@ return [
             [['_route' => '_api_/cities/{id}{._format}_patch', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\City', '_api_operation_name' => '_api_/cities/{id}{._format}_patch', '_format' => null], ['id', '_format'], ['PATCH' => 0], null, false, true, null],
             [['_route' => '_api_/cities/{id}{._format}_delete', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\City', '_api_operation_name' => '_api_/cities/{id}{._format}_delete', '_format' => null], ['id', '_format'], ['DELETE' => 0], null, false, true, null],
         ],
-        361 => [[['_route' => '_api_/countries/{id}{._format}_get', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\Country', '_api_operation_name' => '_api_/countries/{id}{._format}_get', '_format' => null], ['id', '_format'], ['GET' => 0], null, false, true, null]],
-        387 => [
+        365 => [[['_route' => '_api_/continents/{id}{._format}_get', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\Continent', '_api_operation_name' => '_api_/continents/{id}{._format}_get', '_format' => null], ['id', '_format'], ['GET' => 0], null, false, true, null]],
+        391 => [
+            [['_route' => '_api_/continents{._format}_get_collection', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\Continent', '_api_operation_name' => '_api_/continents{._format}_get_collection', '_format' => null], ['_format'], ['GET' => 0], null, false, true, null],
+            [['_route' => '_api_/continents{._format}_post', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\Continent', '_api_operation_name' => '_api_/continents{._format}_post', '_format' => null], ['_format'], ['POST' => 0], null, false, true, null],
+        ],
+        429 => [
+            [['_route' => '_api_/continents/{id}{._format}_patch', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\Continent', '_api_operation_name' => '_api_/continents/{id}{._format}_patch', '_format' => null], ['id', '_format'], ['PATCH' => 0], null, false, true, null],
+            [['_route' => '_api_/continents/{id}{._format}_delete', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\Continent', '_api_operation_name' => '_api_/continents/{id}{._format}_delete', '_format' => null], ['id', '_format'], ['DELETE' => 0], null, false, true, null],
+        ],
+        475 => [[['_route' => '_api_/countries/{id}{._format}_get', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\Country', '_api_operation_name' => '_api_/countries/{id}{._format}_get', '_format' => null], ['id', '_format'], ['GET' => 0], null, false, true, null]],
+        501 => [
             [['_route' => '_api_/countries{._format}_get_collection', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\Country', '_api_operation_name' => '_api_/countries{._format}_get_collection', '_format' => null], ['_format'], ['GET' => 0], null, false, true, null],
             [['_route' => '_api_/countries{._format}_post', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\Country', '_api_operation_name' => '_api_/countries{._format}_post', '_format' => null], ['_format'], ['POST' => 0], null, false, true, null],
         ],
-        425 => [
+        539 => [
             [['_route' => '_api_/countries/{id}{._format}_patch', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\Country', '_api_operation_name' => '_api_/countries/{id}{._format}_patch', '_format' => null], ['id', '_format'], ['PATCH' => 0], null, false, true, null],
             [['_route' => '_api_/countries/{id}{._format}_delete', '_controller' => 'api_platform.symfony.main_controller', '_stateless' => true, '_api_resource_class' => 'App\\Entity\\Country', '_api_operation_name' => '_api_/countries/{id}{._format}_delete', '_format' => null], ['id', '_format'], ['DELETE' => 0], null, false, true, null],
         ],
-        464 => [
+        579 => [
             [['_route' => '_preview_error', '_controller' => 'error_controller::preview', '_format' => 'html'], ['code', '_format'], null, null, false, true, null],
             [null, null, null, null, false, false, 0],
         ],
